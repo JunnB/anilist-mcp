@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "anilist": {
+      "url": "https://VOTRE_DEPLOIEMENT.convex.site/mcp"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "name": "anilist-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MCP AniList personnel hébergé par Convex (grant implicite, 5 outils).",
+  "type": "module",
+  "scripts": {
+    "dev": "convex dev",
+    "dev:once": "convex dev --once",
+    "dashboard": "convex dashboard",
+    "lint": "eslint convex",
+    "test": "tsx --test test/**/*.test.ts",
+    "typecheck": "tsc --noEmit -p convex/tsconfig.json"
+  },
+  "keywords": [
+    "anilist",
+    "mcp",
+    "convex",
+    "anime"
+  ],
+  "author": "JuNN",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "convex": "^1.25.4"
+  },
+  "devDependencies": {
+    "@convex-dev/eslint-plugin": "^1.0.0",
+    "@types/node": "^24.3.0",
+    "eslint": "^9.34.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.67.0"
+  }
+}
